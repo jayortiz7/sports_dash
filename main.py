@@ -14,7 +14,7 @@ from sqlmodel import Field, Session, SQLModel, create_engine, select
 
 import httpx
 from sqlalchemy.exc import IntegrityError
-from espn import fetch_team_schedule, parse_event, find_team
+from espn import fetch_team_schedule, parse_event, find_team, current_season
 
 engine = create_engine("sqlite:///tracker.db", connect_args={"check_same_thread": False})
 
@@ -233,13 +233,17 @@ def all_upcoming(session: SessionDep, tz: TzDep, days: int = Query(7, ge=1, le=3
     return [to_read(m, tz) for m in session.exec(stmt).all()]
 
 @app.post("/teams/{team_id}/sync")
-def sync_matches(team_id: int, session: SessionDep, season: int = Query(2026)):
+def sync_matches(team_id: int, session: SessionDep, season: Optional[int] = Query(None)):
     team = session.get(Team, team_id)
     if not team:
         raise HTTPException(status_code=404, detail="Team not found")
     if not team.espn_id or not team.provider_league:
         raise HTTPException(status_code=404, detail="Team has no provider settings")
-
+    if season is None:
+        try:
+            season = current_season(team.provider_league)
+        except ValueError:
+            rasie HTTPException(status_code=400, detail="Unknown season convention for this league; pass ?season=")
     try:
         events = fetch_team_schedule(team.provider_league, team.espn_id, season)
     except httpx.HTTPError:
