@@ -3,12 +3,30 @@
 ESPN's API is unofficial and can change without notice, so everything that
 touches it lives in this one file.
 """
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from typing import Optional
 from functools import lru_cache
 
 
 import httpx
+
+SEASON_STYLE = {
+    "football/nfl": "start_year",
+    "basketball/nba": "end_year",
+    "hockey/nhl": "end_year",
+    "soccer/all": "none"
+}
+
+def current_season(league_path: str, today: Optional[date] = None) -> Optional[int]:
+    today = today or date.today()
+    style = SEASON_STYLE.get(league_path)
+    if style == "start_year":
+        return today.year if today.month >= 3 else today.year
+    if style == "end_year":
+        return today.year + 1 if today.month >= 8 else today.year
+    if style == "none":
+        return None
+    raise ValueError(f"No season convention known for {league_path}")
 
 BASE_URL = "https://site.api.espn.com/apis/site/v2/sports"
 
@@ -22,9 +40,8 @@ def fetch_team_schedule(
     2 regular season, 3 postseason.
     """
     url = f"{BASE_URL}/{league_path}/teams/{espn_team_id}/schedule"
-    response = httpx.get(
-        url, params={"season": season, "seasontype": seasontype}, timeout=10
-    )
+    params = {"season": season, "seasontype": seasontype} if season is not None else {}
+    response = httpx.get(url, params=params, timeout=10)
     response.raise_for_status()
     return response.json().get("events", [])
 
@@ -55,11 +72,12 @@ def parse_event(
     if ours is None or theirs is None:
         return None
 
+    league_name = (event.get("league") or {}).get("name") or competition
     return {
         "external_id": event["id"],
         "opponent": theirs["team"]["displayName"],
         "is_home": ours["homeAway"] == "home",
-        "competition": competition,
+        "competition": league_name,
         "kickoff_utc": parse_espn_date(event["date"]),
     }
 
