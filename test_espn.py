@@ -1,11 +1,11 @@
 """Tests for espn.py. They use a trimmed copy of a real ESPN event, so they
 never touch the network.   Run with:  pytest -v
 """
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 
 import pytest
 
-from espn import parse_espn_date, parse_event, find_team
+from espn import parse_espn_date, parse_event, find_team, current_season
 
 FAKE_TEAMS = (
     {"id": "9", "displayName": "Green Bay Packers", "shortDisplayName": "Packers",
@@ -84,3 +84,34 @@ def test_parse_espn_date_with_seconds():
 def test_parse_espn_date_rejects_garbage():
     with pytest.raises(ValueError):
         parse_espn_date("next sunday")
+
+def test_nfl_season_is_start_year_until_march():
+    assert current_season("football/nfl", date(2026, 11, 17)) == 2026
+    assert current_season("football/nfl", date(2026, 1, 20)) == 2026
+    assert current_season("football/nfl", date(2027, 3, 15)) == 2027
+
+def test_nba_season_is_end_year_from_august():
+    assert current_season("basketball/nba", date(2026, 11, 17)) == 2027
+    assert current_season("basketball/nba", date(2027, 3, 1)) == 2027
+    assert current_season("basketball/nba", date(2027, 8, 1)) == 2028
+
+def test_unknown_league_raises():
+    with pytest.raises(ValueError):
+        current_season("soccer/eng.1")
+
+MEXICO_EVENT = {
+    "id": "401929763",
+    "date": "2026-11-18T02:30Z",
+    "league": {"name": "Concacaf Nations League"},
+    "competitions": [{"competitors": [
+        {"homeAway": "home", "team": {"id": "203", "displayName": "Mexico"}},
+        {"homeAway": "away", "team": {"id": "1038", "displayName": "Jamaica"}},
+    ]}],
+}
+
+def test_parse_national_team_event_uses_event_competition():
+    result = parse_event(MEXICO_EVENT, "203")
+    assert result["opponent"] == "Jamaica"
+    assert result["is_home"] is True
+    assert result["competition"] == "Concacaf Nations League"
+    assert result["kickoff_utc"] == datetime(2026, 11, 18, 2, 30, tzinfo=timezone.utc)
