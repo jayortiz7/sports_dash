@@ -1,2 +1,5 @@
 tracker.db
 nfl_get.py
+nba_get.py
+nhl_get.py
+int_football_get.py
