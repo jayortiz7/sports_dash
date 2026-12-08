@@ -14,7 +14,7 @@ from sqlmodel import Field, Session, SQLModel, create_engine, select
 
 import httpx
 from sqlalchemy.exc import IntegrityError
-from espn import fetch_team_schedule, parse_event, find_team, current_season
+from espn import fetch_team_schedule, parse_event, find_team, current_season, UPCOMING_ONLY_LEAGUES
 
 engine = create_engine("sqlite:///tracker.db", connect_args={"check_same_thread": False})
 
@@ -41,6 +41,7 @@ class MatchBase(SQLModel):
     is_home: bool = True
     competition: str
     kickoff_utc: datetime  # must include a timezone offset on input
+    time_confirmed: bool = True
 
 
 class Match(MatchBase, table=True):
@@ -243,9 +244,11 @@ def sync_matches(team_id: int, session: SessionDep, season: Optional[int] = Quer
         try:
             season = current_season(team.provider_league)
         except ValueError:
-            rasie HTTPException(status_code=400, detail="Unknown season convention for this league; pass ?season=")
+            raise HTTPException(status_code=400, detail="Unknown season convention for this league; pass ?season=")
     try:
-        events = fetch_team_schedule(team.provider_league, team.espn_id, season)
+        events = fetch_team_schedule(
+            team.provider_league, team.espn_id, season, 
+            fixture=team.provider_league in UPCOMING_ONLY_LEAGUES,)
     except httpx.HTTPError:
         raise HTTPException(status_code=502, detail="Could not reach ESPN")
     

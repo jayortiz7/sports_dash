@@ -17,6 +17,8 @@ SEASON_STYLE = {
     "soccer/all": "none"
 }
 
+UPCOMING_ONLY_LEAGUES = {"soccer/all"}
+
 def current_season(league_path: str, today: Optional[date] = None) -> Optional[int]:
     today = today or date.today()
     style = SEASON_STYLE.get(league_path)
@@ -32,7 +34,7 @@ BASE_URL = "https://site.api.espn.com/apis/site/v2/sports"
 
 
 def fetch_team_schedule(
-    league_path: str, espn_team_id: str, season: int, seasontype: int = 2
+    league_path, espn_team_id, season=None, seasontype=2, fixture=False
 ) -> list[dict]:
     """Return the raw list of events for one team.
 
@@ -41,6 +43,8 @@ def fetch_team_schedule(
     """
     url = f"{BASE_URL}/{league_path}/teams/{espn_team_id}/schedule"
     params = {"season": season, "seasontype": seasontype} if season is not None else {}
+    if fixture:
+        params["fixture"] = "true"
     response = httpx.get(url, params=params, timeout=10)
     response.raise_for_status()
     return response.json().get("events", [])
@@ -66,6 +70,10 @@ def parse_event(
     if not competitions:
         return None
 
+    status_type = competitions[0].get("status", {}).get("type", {})
+    if status_type.get("completed"):
+        return None
+
     competitors = competitions[0].get("competitors", [])
     ours = next((c for c in competitors if c["team"]["id"] == espn_team_id), None)
     theirs = next((c for c in competitors if c["team"]["id"] != espn_team_id), None)
@@ -79,6 +87,7 @@ def parse_event(
         "is_home": ours["homeAway"] == "home",
         "competition": league_name,
         "kickoff_utc": parse_espn_date(event["date"]),
+        "time_confirmed": bool(event.get("timeValid", True)),
     }
 
 
