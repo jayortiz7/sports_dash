@@ -115,3 +115,7 @@ def test_parse_national_team_event_uses_event_competition():
     assert result["is_home"] is True
     assert result["competition"] == "Concacaf Nations League"
     assert result["kickoff_utc"] == datetime(2026, 11, 18, 2, 30, tzinfo=timezone.utc)
+
+def test_parse_event_flags_uncomfirmed_time():
+    event = {**MEXICO_EVENT, "timeValid": False}
+    assert parse_event(event, "203")["time_confirmed"] is False
