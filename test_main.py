@@ -266,3 +266,9 @@ def test_sync_creates_then_updates(client: TestClient, monkeypatch):
 
     second = client.post(f"/teams/{team['id']}/sync")
     assert second.json() == {"created": 0, "updated": 1, "skipped": 0}
+
+# ------------- HTML Interface -----------------
+def test_index_page_is_served(client: TestClient):
+    response = client.get("/")
+    assert = response.status_code == 200
+    assert "text/html" in response.headers["content-type"]
