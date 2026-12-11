@@ -1,0 +1,1401 @@
+{
+  "updated_at": "2026-12-11T19:59:53Z",
+  "teams": [
+    "Green Bay Packers",
+    "Mexico",
+    "Seattle Kraken",
+    "New York Knicks",
+    "Seattle Seahawks",
+    "Arsenal FC",
+    "Mexico (W)"
+  ],
+  "stale_teams": [],
+  "matches": [
+    {
+      "id": "18-401910094",
+      "team": "New York Knicks",
+      "opponent": "Miami Heat",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2026-12-13T01:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401892921",
+      "team": "Seattle Kraken",
+      "opponent": "Nashville Predators",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2026-12-13T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878746",
+      "team": "Arsenal FC",
+      "opponent": "AFC Bournemouth",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "26-401873121",
+      "team": "Seattle Seahawks",
+      "opponent": "New York Giants",
+      "is_home": true,
+      "competition": "NFL",
+      "kickoff_utc": "2026-12-13T21:25:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "9-401873122",
+      "team": "Green Bay Packers",
+      "opponent": "Buffalo Bills",
+      "is_home": true,
+      "competition": "NFL",
+      "kickoff_utc": "2026-12-14T01:20:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910111",
+      "team": "New York Knicks",
+      "opponent": "Houston Rockets",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2026-12-15T01:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401892938",
+      "team": "Seattle Kraken",
+      "opponent": "Nashville Predators",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2026-12-16T01:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910126",
+      "team": "New York Knicks",
+      "opponent": "New Orleans Pelicans",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2026-12-17T01:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401892951",
+      "team": "Seattle Kraken",
+      "opponent": "Columbus Blue Jackets",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2026-12-18T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910135",
+      "team": "New York Knicks",
+      "opponent": "Washington Wizards",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2026-12-19T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401892957",
+      "team": "Seattle Kraken",
+      "opponent": "Pittsburgh Penguins",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2026-12-19T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "26-401873125",
+      "team": "Seattle Seahawks",
+      "opponent": "Philadelphia Eagles",
+      "is_home": false,
+      "competition": "NFL",
+      "kickoff_utc": "2026-12-19T22:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879204",
+      "team": "Arsenal FC",
+      "opponent": "Manchester United",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-20T16:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "9-401873133",
+      "team": "Green Bay Packers",
+      "opponent": "Miami Dolphins",
+      "is_home": true,
+      "competition": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401892977",
+      "team": "Seattle Kraken",
+      "opponent": "Colorado Avalanche",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2026-12-21T01:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910160",
+      "team": "New York Knicks",
+      "opponent": "Cleveland Cavaliers",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2026-12-22T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401892992",
+      "team": "Seattle Kraken",
+      "opponent": "San Jose Sharks",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2026-12-23T02:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910178",
+      "team": "New York Knicks",
+      "opponent": "Utah Jazz",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2026-12-24T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401909097",
+      "team": "New York Knicks",
+      "opponent": "San Antonio Spurs",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2026-12-25T17:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "9-401873141",
+      "team": "Green Bay Packers",
+      "opponent": "Chicago Bears",
+      "is_home": false,
+      "competition": "NFL",
+      "kickoff_utc": "2026-12-25T18:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "26-401873143",
+      "team": "Seattle Seahawks",
+      "opponent": "Los Angeles Rams",
+      "is_home": true,
+      "competition": "NFL",
+      "kickoff_utc": "2026-12-26T01:15:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878735",
+      "team": "Arsenal FC",
+      "opponent": "Crystal Palace",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-27T19:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910198",
+      "team": "New York Knicks",
+      "opponent": "Brooklyn Nets",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2026-12-27T23:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893028",
+      "team": "Seattle Kraken",
+      "opponent": "Philadelphia Flyers",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2026-12-30T02:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879191",
+      "team": "Arsenal FC",
+      "opponent": "Fulham",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2026-12-30T19:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910224",
+      "team": "New York Knicks",
+      "opponent": "Utah Jazz",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2026-12-31T02:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893033",
+      "team": "Seattle Kraken",
+      "opponent": "Vancouver Canucks",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2026-12-31T02:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910234",
+      "team": "New York Knicks",
+      "opponent": "Phoenix Suns",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-01T02:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879185",
+      "team": "Arsenal FC",
+      "opponent": "Ipswich Town",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910242",
+      "team": "New York Knicks",
+      "opponent": "Denver Nuggets",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-02T22:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893060",
+      "team": "Seattle Kraken",
+      "opponent": "New York Islanders",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-03T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "26-401873167",
+      "team": "Seattle Seahawks",
+      "opponent": "Carolina Panthers",
+      "is_home": false,
+      "competition": "NFL",
+      "kickoff_utc": "2027-01-03T18:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893065",
+      "team": "Seattle Kraken",
+      "opponent": "Vancouver Canucks",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-04T01:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "9-401873171",
+      "team": "Green Bay Packers",
+      "opponent": "Houston Texans",
+      "is_home": true,
+      "competition": "NFL",
+      "kickoff_utc": "2027-01-05T01:15:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910264",
+      "team": "New York Knicks",
+      "opponent": "Portland Trail Blazers",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-05T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879177",
+      "team": "Arsenal FC",
+      "opponent": "Brentford",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-05T19:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893080",
+      "team": "Seattle Kraken",
+      "opponent": "Tampa Bay Lightning",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-06T02:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910278",
+      "team": "New York Knicks",
+      "opponent": "Golden State Warriors",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-07T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893098",
+      "team": "Seattle Kraken",
+      "opponent": "Colorado Avalanche",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-09T02:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910298",
+      "team": "New York Knicks",
+      "opponent": "Sacramento Kings",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-09T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401939126",
+      "team": "Arsenal FC",
+      "opponent": "Bradford City",
+      "is_home": false,
+      "competition": "English FA Cup",
+      "kickoff_utc": "2027-01-09T15:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893112",
+      "team": "Seattle Kraken",
+      "opponent": "Vegas Golden Knights",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-10T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "9-401873176",
+      "team": "Green Bay Packers",
+      "opponent": "Detroit Lions",
+      "is_home": true,
+      "competition": "NFL",
+      "kickoff_utc": "2027-01-10T05:00:00Z",
+      "time_confirmed": false
+    },
+    {
+      "id": "26-401873185",
+      "team": "Seattle Seahawks",
+      "opponent": "Los Angeles Rams",
+      "is_home": false,
+      "competition": "NFL",
+      "kickoff_utc": "2027-01-10T05:00:00Z",
+      "time_confirmed": false
+    },
+    {
+      "id": "18-401910316",
+      "team": "New York Knicks",
+      "opponent": "Denver Nuggets",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-12T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893128",
+      "team": "Seattle Kraken",
+      "opponent": "Florida Panthers",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-13T02:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910328",
+      "team": "New York Knicks",
+      "opponent": "Boston Celtics",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-14T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910337",
+      "team": "New York Knicks",
+      "opponent": "Miami Heat",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-15T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893144",
+      "team": "Seattle Kraken",
+      "opponent": "Vancouver Canucks",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-15T02:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878723",
+      "team": "Arsenal FC",
+      "opponent": "Hull City",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-16T15:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910353",
+      "team": "New York Knicks",
+      "opponent": "Dallas Mavericks",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-17T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893163",
+      "team": "Seattle Kraken",
+      "opponent": "San Jose Sharks",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-17T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893174",
+      "team": "Seattle Kraken",
+      "opponent": "Columbus Blue Jackets",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-18T21:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401909475",
+      "team": "New York Knicks",
+      "opponent": "Minnesota Timberwolves",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-18T22:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893183",
+      "team": "Seattle Kraken",
+      "opponent": "Los Angeles Kings",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-20T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401915275",
+      "team": "Arsenal FC",
+      "opponent": "Real Betis",
+      "is_home": false,
+      "competition": "UEFA Champions League",
+      "kickoff_utc": "2027-01-20T20:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910378",
+      "team": "New York Knicks",
+      "opponent": "Toronto Raptors",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-21T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893190",
+      "team": "Seattle Kraken",
+      "opponent": "Buffalo Sabres",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-22T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910389",
+      "team": "New York Knicks",
+      "opponent": "Atlanta Hawks",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-23T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878720",
+      "team": "Arsenal FC",
+      "opponent": "Newcastle United",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-23T17:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893211",
+      "team": "Seattle Kraken",
+      "opponent": "New York Islanders",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-24T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910411",
+      "team": "New York Knicks",
+      "opponent": "LA Clippers",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-25T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893223",
+      "team": "Seattle Kraken",
+      "opponent": "New York Rangers",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-26T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893230",
+      "team": "Seattle Kraken",
+      "opponent": "New Jersey Devils",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-27T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910423",
+      "team": "New York Knicks",
+      "opponent": "Phoenix Suns",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-27T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401915346",
+      "team": "Arsenal FC",
+      "opponent": "Sabah FK",
+      "is_home": true,
+      "competition": "UEFA Champions League",
+      "kickoff_utc": "2027-01-27T20:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910438",
+      "team": "New York Knicks",
+      "opponent": "Atlanta Hawks",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-29T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893249",
+      "team": "Seattle Kraken",
+      "opponent": "Minnesota Wild",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-29T01:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910457",
+      "team": "New York Knicks",
+      "opponent": "Los Angeles Lakers",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-01-31T01:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879154",
+      "team": "Arsenal FC",
+      "opponent": "Manchester City",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-01-31T16:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "203-401937785",
+      "team": "Mexico",
+      "opponent": "Guatemala",
+      "is_home": true,
+      "competition": "International Friendly",
+      "kickoff_utc": "2027-01-31T20:00:00Z",
+      "time_confirmed": false
+    },
+    {
+      "id": "124292-401893271",
+      "team": "Seattle Kraken",
+      "opponent": "New Jersey Devils",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-01-31T21:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910469",
+      "team": "New York Knicks",
+      "opponent": "Brooklyn Nets",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-02T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910482",
+      "team": "New York Knicks",
+      "opponent": "Detroit Pistons",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-04T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893286",
+      "team": "Seattle Kraken",
+      "opponent": "Montreal Canadiens",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-02-04T02:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910492",
+      "team": "New York Knicks",
+      "opponent": "Toronto Raptors",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-05T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878712",
+      "team": "Arsenal FC",
+      "opponent": "Liverpool",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-02-06T15:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910519",
+      "team": "New York Knicks",
+      "opponent": "Oklahoma City Thunder",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-08T02:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910531",
+      "team": "New York Knicks",
+      "opponent": "Charlotte Hornets",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-10T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878706",
+      "team": "Arsenal FC",
+      "opponent": "Ipswich Town",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-02-10T20:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910547",
+      "team": "New York Knicks",
+      "opponent": "Philadelphia 76ers",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-12T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910566",
+      "team": "New York Knicks",
+      "opponent": "Golden State Warriors",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-14T01:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893318",
+      "team": "Seattle Kraken",
+      "opponent": "St. Louis Blues",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-02-14T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893325",
+      "team": "Seattle Kraken",
+      "opponent": "Pittsburgh Penguins",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-02-15T21:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910575",
+      "team": "New York Knicks",
+      "opponent": "Memphis Grizzlies",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-16T01:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910585",
+      "team": "New York Knicks",
+      "opponent": "Detroit Pistons",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-18T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893342",
+      "team": "Seattle Kraken",
+      "opponent": "Ottawa Senators",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-02-18T02:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893358",
+      "team": "Seattle Kraken",
+      "opponent": "Utah Mammoth",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-02-20T02:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878705",
+      "team": "Arsenal FC",
+      "opponent": "Fulham",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-02-20T15:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893367",
+      "team": "Seattle Kraken",
+      "opponent": "Los Angeles Kings",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-02-21T03:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893381",
+      "team": "Seattle Kraken",
+      "opponent": "Boston Bruins",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-02-23T02:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893393",
+      "team": "Seattle Kraken",
+      "opponent": "Anaheim Ducks",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-02-25T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910604",
+      "team": "New York Knicks",
+      "opponent": "Oklahoma City Thunder",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-26T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878697",
+      "team": "Arsenal FC",
+      "opponent": "Manchester United",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-02-27T15:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893419",
+      "team": "Seattle Kraken",
+      "opponent": "Winnipeg Jets",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-02-28T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910621",
+      "team": "New York Knicks",
+      "opponent": "Philadelphia 76ers",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-02-28T01:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910629",
+      "team": "New York Knicks",
+      "opponent": "Milwaukee Bucks",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-01T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893430",
+      "team": "Seattle Kraken",
+      "opponent": "Winnipeg Jets",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-02T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910641",
+      "team": "New York Knicks",
+      "opponent": "Memphis Grizzlies",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-03T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878696",
+      "team": "Arsenal FC",
+      "opponent": "Crystal Palace",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-03-03T20:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893439",
+      "team": "Seattle Kraken",
+      "opponent": "Toronto Maple Leafs",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-03T23:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893448",
+      "team": "Seattle Kraken",
+      "opponent": "Montreal Canadiens",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-05T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910658",
+      "team": "New York Knicks",
+      "opponent": "Dallas Mavericks",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-05T02:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893464",
+      "team": "Seattle Kraken",
+      "opponent": "Ottawa Senators",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-06T20:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910678",
+      "team": "New York Knicks",
+      "opponent": "San Antonio Spurs",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-08T00:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893480",
+      "team": "Seattle Kraken",
+      "opponent": "Boston Bruins",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-09T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910703",
+      "team": "New York Knicks",
+      "opponent": "LA Clippers",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-11T03:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893506",
+      "team": "Seattle Kraken",
+      "opponent": "Los Angeles Kings",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-12T02:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910711",
+      "team": "New York Knicks",
+      "opponent": "Los Angeles Lakers",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-12T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878693",
+      "team": "Arsenal FC",
+      "opponent": "Chelsea",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-03-13T15:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893524",
+      "team": "Seattle Kraken",
+      "opponent": "Edmonton Oilers",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-14T03:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910727",
+      "team": "New York Knicks",
+      "opponent": "Boston Celtics",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-14T16:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893536",
+      "team": "Seattle Kraken",
+      "opponent": "St. Louis Blues",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-16T01:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910739",
+      "team": "New York Knicks",
+      "opponent": "Washington Wizards",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-16T23:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910750",
+      "team": "New York Knicks",
+      "opponent": "Sacramento Kings",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-17T23:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893550",
+      "team": "Seattle Kraken",
+      "opponent": "Vegas Golden Knights",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-18T02:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893564",
+      "team": "Seattle Kraken",
+      "opponent": "Colorado Avalanche",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-20T02:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879115",
+      "team": "Arsenal FC",
+      "opponent": "Sunderland",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-03-20T15:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910772",
+      "team": "New York Knicks",
+      "opponent": "Washington Wizards",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-20T17:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893582",
+      "team": "Seattle Kraken",
+      "opponent": "Los Angeles Kings",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-22T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910795",
+      "team": "New York Knicks",
+      "opponent": "New Orleans Pelicans",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-23T23:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893597",
+      "team": "Seattle Kraken",
+      "opponent": "Vegas Golden Knights",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-24T01:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910804",
+      "team": "New York Knicks",
+      "opponent": "Houston Rockets",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-24T23:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893613",
+      "team": "Seattle Kraken",
+      "opponent": "Anaheim Ducks",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-26T01:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "203-401935564",
+      "team": "Mexico",
+      "opponent": "United States",
+      "is_home": false,
+      "competition": "Concacaf Nations League",
+      "kickoff_utc": "2027-03-26T02:15:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910818",
+      "team": "New York Knicks",
+      "opponent": "Charlotte Hornets",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-26T23:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893619",
+      "team": "Seattle Kraken",
+      "opponent": "Minnesota Wild",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-27T18:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910831",
+      "team": "New York Knicks",
+      "opponent": "Orlando Magic",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-28T16:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893631",
+      "team": "Seattle Kraken",
+      "opponent": "Chicago Blackhawks",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-28T18:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910850",
+      "team": "New York Knicks",
+      "opponent": "Orlando Magic",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-03-31T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893648",
+      "team": "Seattle Kraken",
+      "opponent": "Utah Mammoth",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-03-31T01:40:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910866",
+      "team": "New York Knicks",
+      "opponent": "Charlotte Hornets",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-04-01T23:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910870",
+      "team": "New York Knicks",
+      "opponent": "Brooklyn Nets",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-04-02T23:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893675",
+      "team": "Seattle Kraken",
+      "opponent": "Winnipeg Jets",
+      "is_home": true,
+      "competition": "NHL",
+      "kickoff_utc": "2027-04-03T23:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910893",
+      "team": "New York Knicks",
+      "opponent": "Boston Celtics",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-04-04T23:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893690",
+      "team": "Seattle Kraken",
+      "opponent": "Dallas Stars",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-04-06T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910900",
+      "team": "New York Knicks",
+      "opponent": "Atlanta Hawks",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-04-07T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893698",
+      "team": "Seattle Kraken",
+      "opponent": "Nashville Predators",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-04-07T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910919",
+      "team": "New York Knicks",
+      "opponent": "Milwaukee Bucks",
+      "is_home": false,
+      "competition": "NBA",
+      "kickoff_utc": "2027-04-09T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893712",
+      "team": "Seattle Kraken",
+      "opponent": "St. Louis Blues",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-04-09T00:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910926",
+      "team": "New York Knicks",
+      "opponent": "Detroit Pistons",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-04-09T23:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879103",
+      "team": "Arsenal FC",
+      "opponent": "Coventry City",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-04-10T14:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "124292-401893727",
+      "team": "Seattle Kraken",
+      "opponent": "Chicago Blackhawks",
+      "is_home": false,
+      "competition": "NHL",
+      "kickoff_utc": "2027-04-10T22:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "18-401910941",
+      "team": "New York Knicks",
+      "opponent": "Indiana Pacers",
+      "is_home": true,
+      "competition": "NBA",
+      "kickoff_utc": "2027-04-11T22:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878686",
+      "team": "Arsenal FC",
+      "opponent": "Aston Villa",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-04-17T14:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878680",
+      "team": "Arsenal FC",
+      "opponent": "AFC Bournemouth",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-04-24T14:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878676",
+      "team": "Arsenal FC",
+      "opponent": "Tottenham Hotspur",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-05-01T14:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879081",
+      "team": "Arsenal FC",
+      "opponent": "Leeds United",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-05-08T14:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879079",
+      "team": "Arsenal FC",
+      "opponent": "Nottingham Forest",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-05-15T14:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401879070",
+      "team": "Arsenal FC",
+      "opponent": "Everton",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-05-23T14:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878660",
+      "team": "Arsenal FC",
+      "opponent": "Brighton & Hove Albion",
+      "is_home": true,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-05-30T15:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "2812-401940825",
+      "team": "Mexico (W)",
+      "opponent": "Japan",
+      "is_home": false,
+      "competition": "FIFA Women's World Cup",
+      "kickoff_utc": "2027-06-28T18:00:00Z",
+      "time_confirmed": false
+    },
+    {
+      "id": "2812-401940803",
+      "team": "Mexico (W)",
+      "opponent": "Algeria",
+      "is_home": false,
+      "competition": "FIFA Women's World Cup",
+      "kickoff_utc": "2027-07-03T18:00:00Z",
+      "time_confirmed": false
+    },
+    {
+      "id": "2812-401940837",
+      "team": "Mexico (W)",
+      "opponent": "Netherlands",
+      "is_home": true,
+      "competition": "FIFA Women's World Cup",
+      "kickoff_utc": "2027-07-08T18:00:00Z",
+      "time_confirmed": false
+    }
+  ]
+}

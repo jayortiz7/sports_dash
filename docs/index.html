@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match days</title>
+<style>
+  :root {
+    --paper: #EDF2F4;
+    --ink: #172B36;
+    --muted: #55696F;
+    --line: #C9D5DB;
+    --accent: #0F6E8C;
+    --flag: #8A5200;
+    --bad: #B3261E;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0F1A20;
+      --ink: #E6EEF1;
+      --muted: #93A6B0;
+      --line: #26373F;
+      --accent: #5CC0DD;
+      --flag: #F0C46E;
+      --bad: #FF8A80;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+  }
+
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  h1 {
+    margin: 0;
+    font-family: "Bahnschrift", "DIN Alternate", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+  }
+
+  .sub { margin: 0.3rem 0 0; color: var(--muted); }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .controls label { color: var(--muted); font-size: 0.9rem; }
+
+  select {
+    font: inherit;
+    color: inherit;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 0.4rem 0.7rem;
+  }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .status { min-height: 1.5rem; margin: 1rem 0 0; color: var(--muted); }
+  .status.error { color: var(--bad); }
+
+  .day { margin-top: 1.75rem; }
+  .day h2 {
+    margin: 0;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--ink);
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  .day h2 .rel { margin-left: 0.5rem; color: var(--accent); font-weight: 600; }
+
+  .game {
+    display: grid;
+    grid-template-columns: 7.5rem 1fr;
+    gap: 1rem;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .time {
+    font-family: "Bahnschrift", "DIN Alternate", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.25;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .time.tbc { color: var(--flag); }
+
+  .teams { font-size: 1.05rem; }
+  .teams strong { font-weight: 700; }
+  .teams .vs { color: var(--muted); }
+  .meta { color: var(--muted); font-size: 0.9rem; }
+  .tbc-note { color: var(--flag); font-size: 0.9rem; }
+
+  .empty { margin-top: 2rem; padding: 1.5rem 0; border-top: 2px solid var(--ink); }
+  .empty p { margin: 0 0 0.4rem; }
+  .empty .meta { max-width: 36rem; }
+
+  .footnote { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
+  .footnote p { margin: 0 0 0.25rem; }
+  .footnote .warn { color: var(--flag); }
+
+  @media (max-width: 440px) {
+    h1 { font-size: 2rem; }
+    .game { grid-template-columns: 6rem 1fr; gap: 0.75rem; }
+    .time { font-size: 1.2rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Match days</h1>
+      <p class="sub" id="sub"></p>
+    </div>
+    <div class="controls">
+      <label for="range">Show</label>
+      <select id="range">
+        <option value="7">Next 7 days</option>
+        <option value="14" selected>Next 14 days</option>
+        <option value="30">Next 30 days</option>
+        <option value="60">Next 60 days</option>
+        <option value="120">Next 120 days</option>
+      </select>
+      <label for="team">Team</label>
+      <select id="team"><option value="">All teams</option></select>
+    </div>
+  </header>
+
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div id="list"></div>
+  <div class="footnote" id="footnote"></div>
+</main>
+
+<script>
+  const els = {
+    range: document.getElementById("range"),
+    team: document.getElementById("team"),
+    status: document.getElementById("status"),
+    list: document.getElementById("list"),
+    sub: document.getElementById("sub"),
+    footnote: document.getElementById("footnote"),
+  };
+  const state = { teams: [], matches: [], stale: [], updatedAt: null };
+  const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  els.sub.textContent = "Kickoff times in " + zone.replace(/_/g, " ") + ".";
+
+  // Games that started in the last few hours stay visible, since the schedule
+  // is refreshed only a few times a day and a game may still be in progress.
+  const GRACE_MS = 3 * 60 * 60 * 1000;
+
+  // Build elements with textContent only, so data from the file is never parsed as HTML.
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function setStatus(message, isError) {
+    els.status.textContent = message || "";
+    els.status.classList.toggle("error", Boolean(isError));
+  }
+
+  function dayKey(date) {
+    return date.getFullYear() + "-" + date.getMonth() + "-" + date.getDate();
+  }
+
+  function relativeDay(date) {
+    const now = new Date();
+    const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+    if (dayKey(date) === dayKey(now)) return "Today";
+    if (dayKey(date) === dayKey(tomorrow)) return "Tomorrow";
+    return "";
+  }
+
+  function fillTeamSelect() {
+    const selected = els.team.value;
+    els.team.replaceChildren(new Option("All teams", ""));
+    for (const name of state.teams) els.team.add(new Option(name, name));
+    els.team.value = state.teams.includes(selected) ? selected : "";
+  }
+
+  function render() {
+    const now = Date.now();
+    const from = now - GRACE_MS;
+    const to = now + Number(els.range.value) * 24 * 60 * 60 * 1000;
+    const wanted = els.team.value;
+
+    const games = state.matches.filter((m) => {
+      const t = new Date(m.kickoff_utc).getTime();
+      return t >= from && t <= to && (!wanted || m.team === wanted);
+    });
+    els.list.replaceChildren();
+
+    if (games.length === 0) {
+      const empty = el("div", "empty");
+      empty.append(el("p", "", "No games in the next " + els.range.value + " days."));
+      empty.append(el("p", "meta", "Try a longer range or another team. Schedules refresh automatically a few times a day."));
+      els.list.append(empty);
+      return;
+    }
+
+    const groups = new Map();
+    for (const match of games) {
+      const kickoff = new Date(match.kickoff_utc);
+      const key = dayKey(kickoff);
+      if (!groups.has(key)) groups.set(key, { date: kickoff, items: [] });
+      groups.get(key).items.push({ match, kickoff });
+    }
+
+    for (const { date, items } of groups.values()) {
+      const section = el("section", "day");
+      const heading = el("h2", "", date.toLocaleDateString([], { weekday: "long", month: "short", day: "numeric" }));
+      const rel = relativeDay(date);
+      if (rel) heading.append(el("span", "rel", rel));
+      section.append(heading);
+
+      for (const { match, kickoff } of items) {
+        const row = el("div", "game");
+        const confirmed = match.time_confirmed !== false;
+        row.append(el("div", "time" + (confirmed ? "" : " tbc"),
+          confirmed ? kickoff.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "TBC"));
+
+        const info = el("div");
+        const teams = el("div", "teams");
+        teams.append(el("strong", "", match.team));
+        teams.append(el("span", "vs", match.is_home ? " vs " : " at "));
+        teams.append(document.createTextNode(match.opponent));
+        info.append(teams, el("div", "meta", match.competition));
+        if (!confirmed) info.append(el("div", "tbc-note", "Kickoff time not confirmed yet"));
+        row.append(info);
+        section.append(row);
+      }
+      els.list.append(section);
+    }
+  }
+
+  function renderFootnote() {
+    els.footnote.replaceChildren();
+    if (state.stale.length > 0) {
+      els.footnote.append(el("p", "warn",
+        "Could not refresh " + state.stale.join(", ") + " last time. Showing the games saved earlier."));
+    }
+    if (state.updatedAt) {
+      const when = new Date(state.updatedAt).toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" });
+      els.footnote.append(el("p", "", "Schedule last changed " + when + "."));
+    }
+  }
+
+  async function load() {
+    setStatus("Loading games…");
+    try {
+      const response = await fetch("matches.json", { cache: "no-cache" });
+      if (!response.ok) throw new Error(response.status + " " + response.statusText);
+      const data = await response.json();
+      state.teams = data.teams || [];
+      state.matches = data.matches || [];
+      state.stale = data.stale_teams || [];
+      state.updatedAt = data.updated_at || null;
+      fillTeamSelect();
+      render();
+      renderFootnote();
+      setStatus("");
+    } catch (error) {
+      setStatus("Could not load the schedule: " + error.message, true);
+    }
+  }
+
+  els.range.addEventListener("change", render);
+  els.team.addEventListener("change", render);
+  load();
+</script>
+</body>
+</html>

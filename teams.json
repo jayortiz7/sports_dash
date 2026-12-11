@@ -1,0 +1,9 @@
+[
+  {"name": "Green Bay Packers", "espn_id": "9", "provider_league": "football/nfl"},
+  {"name": "Mexico", "espn_id": "203", "provider_league": "soccer/all"},
+  {"name": "Seattle Kraken", "espn_id": "124292", "provider_league": "hockey/nhl"},
+  {"name": "New York Knicks", "espn_id": "18", "provider_league": "basketball/nba"},
+  {"name": "Seattle Seahawks", "espn_id": "26", "provider_league": "football/nfl"},
+  {"name": "Arsenal FC", "espn_id": "359", "provider_league": "soccer/eng.1"},
+  {"name": "Mexico (W)", "espn_id": "2812", "provider_league": "soccer/all"}
+]

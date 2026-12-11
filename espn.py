@@ -19,7 +19,12 @@ SEASON_STYLE = {
 
 UPCOMING_ONLY_LEAGUES = {"soccer/all"}
 
-def current_season(league_path: str, today: Optional[date] = None) -> Optional[int]:
+def schedule_league(league_path: str) -> str:
+    """ Soccer clubs play in several competitions, so use ESPN's all-competitions feed."""
+    return "soccer/all" if league_path.startswith("soccer/") else league_path
+
+def current_season(league_path, today: Optional[date] = None) -> Optional[int]:
+    league_path = schedule_league(league_path)
     today = today or date.today()
     style = SEASON_STYLE.get(league_path)
     if style == "start_year":

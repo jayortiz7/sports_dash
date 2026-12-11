@@ -14,7 +14,11 @@ from sqlmodel import Field, Session, SQLModel, create_engine, select
 
 import httpx
 from sqlalchemy.exc import IntegrityError
-from espn import fetch_team_schedule, parse_event, find_team, current_season, UPCOMING_ONLY_LEAGUES
+from espn import fetch_team_schedule, parse_event, find_team, current_season, UPCOMING_ONLY_LEAGUES, schedule_league
+
+from pathlib import Path
+from fastapi.responses import FileResponse
+
 
 engine = create_engine("sqlite:///tracker.db", connect_args={"check_same_thread": False})
 
@@ -112,6 +116,10 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="Match Tracker", lifespan=lifespan)
+
+@app.get("/", include_in_schema=False)
+def index():
+    return FileResponse(Path(__file__).parent / "index.html")
 
 
 # ---------- Teams ----------
@@ -246,16 +254,17 @@ def sync_matches(team_id: int, session: SessionDep, season: Optional[int] = Quer
         except ValueError:
             raise HTTPException(status_code=400, detail="Unknown season convention for this league; pass ?season=")
     try:
+        feed = schedule_league(team.provider_league)
         events = fetch_team_schedule(
-            team.provider_league, team.espn_id, season, 
-            fixture=team.provider_league in UPCOMING_ONLY_LEAGUES,)
+            feed, team.espn_id, season, 
+            fixture=feed in UPCOMING_ONLY_LEAGUES,)
     except httpx.HTTPError:
         raise HTTPException(status_code=502, detail="Could not reach ESPN")
     
     created = updated = skipped = 0
 
     for raw in events:
-        parsed = parse_event(raw, team.espn_id)
+        parsed = parse_event(raw, team.espn_id, default_competition(team.provider_league))
         if parsed is None:
             skipped += 1
             continue
