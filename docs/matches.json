@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:59:53Z",
+  "updated_at": "2026-12-12T14:48:12Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -354,6 +354,15 @@
       "time_confirmed": true
     },
     {
+      "id": "359-401939126",
+      "team": "Arsenal FC",
+      "opponent": "Bradford City",
+      "is_home": false,
+      "competition": "English FA Cup",
+      "kickoff_utc": "2027-01-08T19:45:00Z",
+      "time_confirmed": true
+    },
+    {
       "id": "124292-401893098",
       "team": "Seattle Kraken",
       "opponent": "Colorado Avalanche",
@@ -369,15 +378,6 @@
       "is_home": false,
       "competition": "NBA",
       "kickoff_utc": "2027-01-09T03:00:00Z",
-      "time_confirmed": true
-    },
-    {
-      "id": "359-401939126",
-      "team": "Arsenal FC",
-      "opponent": "Bradford City",
-      "is_home": false,
-      "competition": "English FA Cup",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
       "time_confirmed": true
     },
     {
@@ -1376,8 +1376,8 @@
       "opponent": "Japan",
       "is_home": false,
       "competition": "FIFA Women's World Cup",
-      "kickoff_utc": "2027-06-28T18:00:00Z",
-      "time_confirmed": false
+      "kickoff_utc": "2027-06-28T21:00:00Z",
+      "time_confirmed": true
     },
     {
       "id": "2812-401940803",
@@ -1385,8 +1385,8 @@
       "opponent": "Algeria",
       "is_home": false,
       "competition": "FIFA Women's World Cup",
-      "kickoff_utc": "2027-07-03T18:00:00Z",
-      "time_confirmed": false
+      "kickoff_utc": "2027-07-03T16:00:00Z",
+      "time_confirmed": true
     },
     {
       "id": "2812-401940837",
@@ -1394,8 +1394,8 @@
       "opponent": "Netherlands",
       "is_home": true,
       "competition": "FIFA Women's World Cup",
-      "kickoff_utc": "2027-07-08T18:00:00Z",
-      "time_confirmed": false
+      "kickoff_utc": "2027-07-08T19:00:00Z",
+      "time_confirmed": true
     }
   ]
 }
