@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:34:19Z",
+  "updated_at": "2026-12-14T03:47:15Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,24 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "359-401878746",
-      "team": "Arsenal FC",
-      "opponent": "AFC Bournemouth",
-      "is_home": true,
-      "competition": "English Premier League",
-      "kickoff_utc": "2026-12-13T14:00:00Z",
-      "time_confirmed": true
-    },
-    {
-      "id": "26-401873121",
-      "team": "Seattle Seahawks",
-      "opponent": "New York Giants",
-      "is_home": true,
-      "competition": "NFL",
-      "kickoff_utc": "2026-12-13T21:25:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "9-401873122",
       "team": "Green Bay Packers",
