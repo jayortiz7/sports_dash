@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:47:15Z",
+  "updated_at": "2026-12-15T01:41:58Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,15 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "9-401873122",
-      "team": "Green Bay Packers",
-      "opponent": "Buffalo Bills",
-      "is_home": true,
-      "competition": "NFL",
-      "kickoff_utc": "2026-12-14T01:20:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "18-401910111",
       "team": "New York Knicks",
