@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:51:26Z",
+  "updated_at": "2026-12-18T05:22:19Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,15 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "124292-401892951",
-      "team": "Seattle Kraken",
-      "opponent": "Columbus Blue Jackets",
-      "is_home": false,
-      "competition": "NHL",
-      "kickoff_utc": "2026-12-18T00:00:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "18-401910135",
       "team": "New York Knicks",
