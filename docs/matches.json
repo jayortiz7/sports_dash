@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:22:19Z",
+  "updated_at": "2026-12-18T21:58:37Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -332,7 +332,7 @@
       "opponent": "Denver Nuggets",
       "is_home": true,
       "competition": "NBA",
-      "kickoff_utc": "2027-01-12T00:30:00Z",
+      "kickoff_utc": "2027-01-12T00:00:00Z",
       "time_confirmed": true
     },
     {
