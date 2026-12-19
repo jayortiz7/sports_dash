@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:58:37Z",
+  "updated_at": "2026-12-19T05:11:34Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,24 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "18-401910135",
-      "team": "New York Knicks",
-      "opponent": "Washington Wizards",
-      "is_home": false,
-      "competition": "NBA",
-      "kickoff_utc": "2026-12-19T00:00:00Z",
-      "time_confirmed": true
-    },
-    {
-      "id": "124292-401892957",
-      "team": "Seattle Kraken",
-      "opponent": "Pittsburgh Penguins",
-      "is_home": false,
-      "competition": "NHL",
-      "kickoff_utc": "2026-12-19T00:00:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "26-401873125",
       "team": "Seattle Seahawks",
