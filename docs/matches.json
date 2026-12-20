@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:11:34Z",
+  "updated_at": "2026-12-20T04:59:03Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,15 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "26-401873125",
-      "team": "Seattle Seahawks",
-      "opponent": "Philadelphia Eagles",
-      "is_home": false,
-      "competition": "NFL",
-      "kickoff_utc": "2026-12-19T22:00:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "359-401879204",
       "team": "Arsenal FC",
