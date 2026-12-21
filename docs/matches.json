@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:39:23Z",
+  "updated_at": "2026-12-21T15:19:09Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -486,6 +486,15 @@
       "is_home": false,
       "competition": "NHL",
       "kickoff_utc": "2027-01-29T01:00:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "203-401948549",
+      "team": "Mexico",
+      "opponent": "Uruguay",
+      "is_home": true,
+      "competition": "International Friendly",
+      "kickoff_utc": "2027-01-29T02:00:00Z",
       "time_confirmed": true
     },
     {
