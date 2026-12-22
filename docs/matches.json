@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:59:34Z",
+  "updated_at": "2026-12-22T23:06:11Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -566,7 +566,7 @@
       "opponent": "Liverpool",
       "is_home": true,
       "competition": "English Premier League",
-      "kickoff_utc": "2027-02-06T15:00:00Z",
+      "kickoff_utc": "2027-02-07T16:30:00Z",
       "time_confirmed": true
     },
     {
@@ -593,7 +593,7 @@
       "opponent": "Ipswich Town",
       "is_home": false,
       "competition": "English Premier League",
-      "kickoff_utc": "2027-02-10T20:00:00Z",
+      "kickoff_utc": "2027-02-11T20:00:00Z",
       "time_confirmed": true
     },
     {
@@ -674,7 +674,7 @@
       "opponent": "Fulham",
       "is_home": true,
       "competition": "English Premier League",
-      "kickoff_utc": "2027-02-20T15:00:00Z",
+      "kickoff_utc": "2027-02-20T12:30:00Z",
       "time_confirmed": true
     },
     {
@@ -714,15 +714,6 @@
       "time_confirmed": true
     },
     {
-      "id": "359-401878697",
-      "team": "Arsenal FC",
-      "opponent": "Manchester United",
-      "is_home": false,
-      "competition": "English Premier League",
-      "kickoff_utc": "2027-02-27T15:00:00Z",
-      "time_confirmed": true
-    },
-    {
       "id": "124292-401893419",
       "team": "Seattle Kraken",
       "opponent": "Winnipeg Jets",
@@ -738,6 +729,15 @@
       "is_home": true,
       "competition": "NBA",
       "kickoff_utc": "2027-02-28T01:30:00Z",
+      "time_confirmed": true
+    },
+    {
+      "id": "359-401878697",
+      "team": "Arsenal FC",
+      "opponent": "Manchester United",
+      "is_home": false,
+      "competition": "English Premier League",
+      "kickoff_utc": "2027-02-28T16:30:00Z",
       "time_confirmed": true
     },
     {
