@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:59:49Z",
+  "updated_at": "2026-12-24T06:03:15Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,15 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "18-401910178",
-      "team": "New York Knicks",
-      "opponent": "Utah Jazz",
-      "is_home": true,
-      "competition": "NBA",
-      "kickoff_utc": "2026-12-24T00:30:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "18-401909097",
       "team": "New York Knicks",
