@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:52:20Z",
+  "updated_at": "2026-12-27T22:15:39Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,15 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "359-401878735",
-      "team": "Arsenal FC",
-      "opponent": "Crystal Palace",
-      "is_home": false,
-      "competition": "English Premier League",
-      "kickoff_utc": "2026-12-27T19:00:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "18-401910198",
       "team": "New York Knicks",
