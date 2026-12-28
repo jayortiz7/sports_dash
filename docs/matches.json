@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:15:39Z",
+  "updated_at": "2026-12-28T06:30:50Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,15 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "18-401910198",
-      "team": "New York Knicks",
-      "opponent": "Brooklyn Nets",
-      "is_home": true,
-      "competition": "NBA",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "124292-401893028",
       "team": "Seattle Kraken",
