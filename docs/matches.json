@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:24:51Z",
+  "updated_at": "2026-12-30T23:31:28Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,15 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "359-401879191",
-      "team": "Arsenal FC",
-      "opponent": "Fulham",
-      "is_home": false,
-      "competition": "English Premier League",
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "18-401910224",
       "team": "New York Knicks",
