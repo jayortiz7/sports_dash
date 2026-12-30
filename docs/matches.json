@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:30:50Z",
+  "updated_at": "2026-12-30T06:24:51Z",
   "teams": [
     "Green Bay Packers",
     "Mexico",
@@ -11,15 +11,6 @@
   ],
   "stale_teams": [],
   "matches": [
-    {
-      "id": "124292-401893028",
-      "team": "Seattle Kraken",
-      "opponent": "Philadelphia Flyers",
-      "is_home": true,
-      "competition": "NHL",
-      "kickoff_utc": "2026-12-30T02:40:00Z",
-      "time_confirmed": true
-    },
     {
       "id": "359-401879191",
       "team": "Arsenal FC",
